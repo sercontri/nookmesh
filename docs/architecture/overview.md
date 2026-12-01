@@ -47,7 +47,7 @@ In practice:
 
 ## Diagram
 
-![NookMesh Architecture](../assets/images/architecture-overview.en.png)
+![NookMesh Architecture](../assets/images/architecture-overview.png)
 
 ---
 

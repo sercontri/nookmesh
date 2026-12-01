@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/github/license/sercontri/nookmesh)
 ![Last Commit](https://img.shields.io/github/last-commit/sercontri/nookmesh)
 ![Stars](https://img.shields.io/github/stars/sercontri/nookmesh)
-[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5f5f?logo=ko-fi&logoColor=white)](https://ko-fi.com/nooktrail)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5f5f?logo=ko-fi&logoColor=white)](https://ko-fi.com/nookmesh)
 
 **Self-hosted real-time location sharing platform with complete privacy and full control over your data.**
 
@@ -51,7 +51,7 @@ NookMesh receives locations from mobile devices through **OwnTracks**, processes
 
 All authentication, user management, expiration processing, visibility filtering, and access control occur entirely within your own backend.
 
-![NookMesh Architecture](docs/assets/images/architecture-overview.en.png)
+![NookMesh Architecture](docs/assets/images/architecture-overview.png)
 
 📘 Detailed architecture documentation is available in the technical documentation.
 
@@ -258,7 +258,7 @@ If you find it useful, you can support it by:
 - 📖 improving documentation
 - 🔀 contributing code
 - 📣 sharing the project
-- ☕ supporting development on [Ko-fi](https://ko-fi.com/nooktrail)
+- ☕ supporting development on [Ko-fi](https://ko-fi.com/nookmesh)
 
 Your support helps maintain testing infrastructure, improve documentation, and continue developing privacy-focused open-source tools.
 

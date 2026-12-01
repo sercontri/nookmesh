@@ -5,7 +5,7 @@
 ![License](https://img.shields.io/github/license/sercontri/nookmesh)
 ![Last Commit](https://img.shields.io/github/last-commit/sercontri/nookmesh)
 ![Stars](https://img.shields.io/github/stars/sercontri/nookmesh)
-[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5f5f?logo=ko-fi&logoColor=white)](https://ko-fi.com/nooktrail)
+[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5f5f?logo=ko-fi&logoColor=white)](https://ko-fi.com/nookmesh)
 
 **Plataforma autoalojada para compartir ubicación en tiempo real con privacidad total y control completo sobre tus datos.**
 
@@ -258,7 +258,7 @@ Si te resulta útil, puedes apoyar:
 - 📖 mejorar documentación
 - 🔀 contribuir con código
 - 📣 compartir el proyecto
-- ☕ apoyar el desarrollo en [Ko-fi](https://ko-fi.com/nooktrail)
+- ☕ apoyar el desarrollo en [Ko-fi](https://ko-fi.com/nookmesh)
 
 Tu apoyo ayuda a mantener infraestructura de pruebas, mejorar documentación y continuar desarrollando herramientas abiertas centradas en privacidad.
 
