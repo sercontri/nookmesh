@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/images/readme-banner.es.png">
+  <img alt="NookMesh" src="docs/assets/images/readme-banner-claro.es.png" width="100%">
+</picture>
+
 # NookMesh
 
 🇬🇧 [English version](README.md)
