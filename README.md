@@ -10,6 +10,7 @@
 ![License](https://img.shields.io/github/license/sercontri/nookmesh)
 ![Last Commit](https://img.shields.io/github/last-commit/sercontri/nookmesh)
 ![Stars](https://img.shields.io/github/stars/sercontri/nookmesh)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/sercontri)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/nookmesh)
 
 **Self-hosted real-time location sharing platform with complete privacy and full control over your data.**
@@ -263,6 +264,7 @@ If you find it useful, you can support it by:
 - 📖 improving documentation
 - 🔀 contributing code
 - 📣 sharing the project
+- 💖 sponsoring on [GitHub Sponsors](https://github.com/sponsors/sercontri)
 - ☕ supporting development on [Buy Me a Coffee](https://buymeacoffee.com/nookmesh)
 
 Your support helps maintain testing infrastructure, improve documentation, and continue developing privacy-focused open-source tools.
